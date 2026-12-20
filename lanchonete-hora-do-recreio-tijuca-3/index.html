@@ -34,7 +34,7 @@ nav a{flex-shrink:0;color:#331c0d;text-decoration:none;font-weight:600;font-size
 .hero-designed::after{background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.42) 88%,rgba(0,0,0,.55))}
 .hero-pattern{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.22) 1.6px,transparent 1.7px);background-size:26px 26px;opacity:.5}
 .hero .inner{position:relative;z-index:1;max-width:1080px;margin:0 auto;width:100%}
-.hero .illus,.split-photo .illus{position:absolute;top:16px;right:16px;z-index:2;background:rgba(0,0,0,.55);color:rgba(255,255,255,.92);font-size:11px;font-weight:600;border-radius:999px;padding:4px 10px}
+.hero .illus,.split-photo .illus,.svc-photo .illus{position:absolute;top:16px;right:16px;z-index:2;background:rgba(0,0,0,.55);color:rgba(255,255,255,.92);font-size:11px;font-weight:600;border-radius:999px;padding:4px 10px}
 @keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.12)}}
 .tag{display:inline-block;background:#c2410c;color:#ffffff;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .hero h1,.hero-split h1{font-family:"Archivo",system-ui,-apple-system,sans-serif;font-size:clamp(40px,7.5vw,68px);line-height:1.02;margin:16px 0 12px;max-width:720px}
@@ -148,7 +148,7 @@ html.js .reveal.visible{opacity:1;transform:none}
 <section id="servicos"><p class="kicker">Cardápio</p><h2>Feito pra dar água na boca</h2><p class="sub">Escolha o seu pedido, adicione ao pedido e envie pelo WhatsApp — chega tudo pronto pra gente confirmar. Ou toque em “Direto” pra falar de um item só.</p><p class="notice"><strong>Itens de exemplo e preços a confirmar.</strong> Os valores não estão publicados aqui — consulte o preço atual de cada item no WhatsApp. Se você quer algo que não está na lista, escreva no orçamento livre do pedido.</p>
 <div class="svc-search"><input id="svc-search" type="search" placeholder="Buscar no cardápio… ex.: salgados assados e fritos" aria-label="Buscar no cardápio"></div>
 <div class="svc-grid"><article class="svc reveal" data-name="salgados assados e fritos">
-  <div class="svc-photo"><img src="ramo-1.jpg" alt="Salgados assados e fritos" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-1.jpg" alt="Salgados assados e fritos" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Salgados assados e fritos</h3><p>Coxinha, empada e outros clássicos quentinhos, prontos para acompanhar o café ou o lanche da tarde.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="0" aria-label="Adicionar Salgados assados e fritos ao pedido">＋ Adicionar</button>
@@ -156,7 +156,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Salgados%20assados%20e%20fritos%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Salgados assados e fritos no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="lanches na chapa">
-  <div class="svc-photo"><img src="ramo-2.jpg" alt="Lanches na chapa" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-2.jpg" alt="Lanches na chapa" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Lanches na chapa</h3><p>Pão fresquinho, queijo derretido e recheio caprichado, feitos na hora para matar a fome.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="1" aria-label="Adicionar Lanches na chapa ao pedido">＋ Adicionar</button>
@@ -164,7 +164,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Lanches%20na%20chapa%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Lanches na chapa no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="sanduíche natural">
-  <div class="svc-photo"><img src="ramo-3.jpg" alt="Sanduíche natural" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-3.jpg" alt="Sanduíche natural" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Sanduíche natural</h3><p>Opção leve e prática para o dia a dia, ideal para levar ou comer rapidinho na Tijuca.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="2" aria-label="Adicionar Sanduíche natural ao pedido">＋ Adicionar</button>
@@ -172,7 +172,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Sandu%C3%ADche%20natural%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Sanduíche natural no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="sucos e vitaminas">
-  <div class="svc-photo"><img src="ramo-4.jpg" alt="Sucos e vitaminas" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-4.jpg" alt="Sucos e vitaminas" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Sucos e vitaminas</h3><p>Frutas frescas batidas na hora para refrescar e acompanhar qualquer lanche.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="3" aria-label="Adicionar Sucos e vitaminas ao pedido">＋ Adicionar</button>
@@ -180,7 +180,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Sucos%20e%20vitaminas%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Sucos e vitaminas no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="café e bebidas quentes">
-  <div class="svc-photo"><img src="ramo-5.jpg" alt="Café e bebidas quentes" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-5.jpg" alt="Café e bebidas quentes" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Café e bebidas quentes</h3><p>Café passado na hora, chocolate quente e outras bebidas para começar bem o dia.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="4" aria-label="Adicionar Café e bebidas quentes ao pedido">＋ Adicionar</button>
@@ -188,7 +188,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Caf%C3%A9%20e%20bebidas%20quentes%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Café e bebidas quentes no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="refeição rápida">
-  <div class="svc-photo"><img src="ramo-6.jpg" alt="Refeição rápida" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-6.jpg" alt="Refeição rápida" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Refeição rápida</h3><p>Pratos práticos para o almoço no bairro, sem complicação e com sabor de comida caseira.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="5" aria-label="Adicionar Refeição rápida ao pedido">＋ Adicionar</button>
@@ -196,7 +196,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Refei%C3%A7%C3%A3o%20r%C3%A1pida%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Refeição rápida no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="açaí e sobremesas">
-  <div class="svc-photo"><img src="ramo-1.jpg" alt="Açaí e sobremesas" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-1.jpg" alt="Açaí e sobremesas" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Açaí e sobremesas</h3><p>Açaí gelado e doces para fechar o lanche ou adoçar a pausa no meio do dia.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="6" aria-label="Adicionar Açaí e sobremesas ao pedido">＋ Adicionar</button>
@@ -204,7 +204,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22A%C3%A7a%C3%AD%20e%20sobremesas%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Açaí e sobremesas no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="salgados fresquinhos">
-  <div class="svc-photo"><img src="ramo-2.jpg" alt="Salgados fresquinhos" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-2.jpg" alt="Salgados fresquinhos" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Salgados fresquinhos</h3><p>Coxinha, pastel, empada e muito mais, toda hora.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="7" aria-label="Adicionar Salgados fresquinhos ao pedido">＋ Adicionar</button>
@@ -212,7 +212,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Salgados%20fresquinhos%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Salgados fresquinhos no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="x-tudo da casa">
-  <div class="svc-photo"><img src="ramo-3.jpg" alt="X-tudo da casa" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-3.jpg" alt="X-tudo da casa" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>X-tudo da casa</h3><p>Completo e caprichado, do tamanho da sua fome.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="8" aria-label="Adicionar X-tudo da casa ao pedido">＋ Adicionar</button>
@@ -220,7 +220,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22X-tudo%20da%20casa%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir X-tudo da casa no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="sanduíches na chapa">
-  <div class="svc-photo"><img src="ramo-4.jpg" alt="Sanduíches na chapa" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-4.jpg" alt="Sanduíches na chapa" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Sanduíches na chapa</h3><p>Misto, bauru e os clássicos bem tostados.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="9" aria-label="Adicionar Sanduíches na chapa ao pedido">＋ Adicionar</button>
@@ -228,7 +228,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Sandu%C3%ADches%20na%20chapa%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Sanduíches na chapa no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="sanduíches naturais">
-  <div class="svc-photo"><img src="ramo-5.jpg" alt="Sanduíches naturais" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-5.jpg" alt="Sanduíches naturais" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Sanduíches naturais</h3><p>Opções leves e saborosas pro seu dia.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="10" aria-label="Adicionar Sanduíches naturais ao pedido">＋ Adicionar</button>
@@ -236,7 +236,7 @@ html.js .reveal.visible{opacity:1;transform:none}
     <a class="svc-wa" href="https://wa.me/552135792223?text=Ol%C3%A1%2C%20Lanchonete%20Hora%20do%20Recreio%20Tijuca!%20Vi%20no%20site%20o%20item%20%22Sandu%C3%ADches%20naturais%22%20e%20quero%20pedir.%20Qual%20%C3%A9%20o%20valor%3F" aria-label="Pedir Sanduíches naturais no WhatsApp">✆ Direto</a>
   </div></div></article>
 <article class="svc reveal" data-name="cachorro-quente">
-  <div class="svc-photo"><img src="ramo-6.jpg" alt="Cachorro-quente" loading="lazy"><span class="svc-price consult">Consultar no WhatsApp</span></div>
+  <div class="svc-photo"><img src="ramo-6.jpg" alt="Cachorro-quente" loading="lazy"><span class="illus">Foto ilustrativa</span><span class="svc-price consult">Consultar no WhatsApp</span></div>
   <div class="svc-body"><h3>Cachorro-quente</h3><p>Completo, com tudo que tem direito.</p>
   <div class="svc-actions">
     <button type="button" class="add-btn" data-add="11" aria-label="Adicionar Cachorro-quente ao pedido">＋ Adicionar</button>
